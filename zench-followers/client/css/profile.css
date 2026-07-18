@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Topbar */
+
+.topbar{
+    background:#2563eb;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.topbar h2{
+    font-size:28px;
+}
+
+.topbar nav{
+    display:flex;
+    gap:25px;
+}
+
+.topbar nav a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.topbar nav a.active,
+.topbar nav a:hover{
+    text-decoration:underline;
+}
+
+/* Profile Layout */
+
+.profile-container{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:30px;
+}
+
+/* Profile Card */
+
+.profile-card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.avatar i{
+    font-size:110px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.profile-card h2{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.profile-card p{
+    color:#666;
+}
+
+/* Profile Details */
+
+.profile-details{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.profile-details h2{
+    color:#2563eb;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.save-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.save-btn:hover{
+    background:#1d4ed8;
+}
+
+.save-btn i{
+    margin-right:8px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.profile-container{
+    grid-template-columns:1fr;
+}
+
+.topbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.topbar nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}

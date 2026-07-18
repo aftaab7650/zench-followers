@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zench Followers Admin</title>
+
+<link rel="stylesheet" href="css/admin.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>Zench Admin</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#"><i class="fas fa-chart-pie"></i> Dashboard</a></li>
+
+<li><a href="#"><i class="fas fa-users"></i> Users</a></li>
+
+<li><a href="#"><i class="fas fa-cart-shopping"></i> Orders</a></li>
+
+<li><a href="#"><i class="fas fa-list"></i> Services</a></li>
+
+<li><a href="#"><i class="fab fa-paypal"></i> PayPal Payments</a></li>
+
+<li><a href="#"><i class="fas fa-wallet"></i> Provider Balance</a></li>
+
+<li><a href="#"><i class="fas fa-rotate"></i> Refill Orders</a></li>
+
+<li><a href="#"><i class="fas fa-ban"></i> Cancel Orders</a></li>
+
+<li><a href="#"><i class="fas fa-headset"></i> Support Tickets</a></li>
+
+<li><a href="#"><i class="fas fa-bullhorn"></i> Announcements</a></li>
+
+<li><a href="#"><i class="fas fa-gear"></i> Settings</a></li>
+
+<li><a href="#"><i class="fas fa-right-from-bracket"></i> Logout</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<header>
+
+<div>
+
+<h1>Admin Dashboard</h1>
+
+<p>Welcome back, Administrator</p>
+
+</div>
+
+<div class="admin-info">
+
+<i class="fas fa-user-circle"></i>
+
+<span>Admin</span>
+
+</div>
+
+</header>
+
+<!-- Statistics -->
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Total Users</h3>
+
+<h2 id="users">0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Total Orders</h3>
+
+<h2 id="orders">0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Revenue</h3>
+
+<h2 id="revenue">$0.00</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Provider Balance</h3>
+
+<h2 id="balance">$0.00</h2>
+
+</div>
+
+</div>
+
+<!-- Quick Actions -->
+
+<div class="quick-actions">
+
+<button>
+<i class="fas fa-sync"></i>
+Sync Services
+</button>
+
+<button>
+<i class="fab fa-paypal"></i>
+View Payments
+</button>
+
+<button>
+<i class="fas fa-wallet"></i>
+Check Balance
+</button>
+
+<button>
+<i class="fas fa-download"></i>
+Export Orders
+</button>
+
+</div>
+
+<!-- Latest Orders -->
+
+<div class="table-container">
+
+<h2>Latest Orders</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>User</th>
+
+<th>Service</th>
+
+<th>Quantity</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+<th>Date</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="ordersTable">
+
+<tr>
+
+<td>#1001</td>
+
+<td>Zench</td>
+
+<td>TikTok Followers</td>
+
+<td>1000</td>
+
+<td>$0.80</td>
+
+<td>
+
+<span class="pending">
+
+Pending
+
+</span>
+
+</td>
+
+<td>17 Jul 2026</td>
+
+<td>
+
+<button>
+
+View
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- Recent Payments -->
+
+<div class="payments">
+
+<h2>Recent PayPal Payments</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Transaction ID</th>
+
+<th>User</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>TXN001</td>
+
+<td>Zench</td>
+
+<td>$5.00</td>
+
+<td>
+
+<span class="completed">
+
+Completed
+
+</span>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,273 @@
+/* =====================================
+   ZENCH FOLLOWERS - LOGIN PAGE CSS
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #071426, #0b2239);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+/* Background Effects */
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(0, 255, 170, 0.15);
+    border-radius: 50%;
+    top: -150px;
+    left: -150px;
+    filter: blur(80px);
+}
+
+body::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(0, 120, 255, 0.18);
+    border-radius: 50%;
+    bottom: -120px;
+    right: -120px;
+    filter: blur(90px);
+}
+
+
+/* Login Container */
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+
+.login-box {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 18px;
+    padding: 40px 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+
+/* Logo */
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-logo img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.login-logo h1 {
+    color: white;
+    font-size: 28px;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+.login-logo span {
+    color: #00e68a;
+}
+
+
+/* Title */
+
+.login-box h2 {
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #b9c4d4;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* Input Fields */
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+
+.input-group input {
+    width: 100%;
+    padding: 15px 18px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+.input-group input::placeholder {
+    color: #b5bdc9;
+}
+
+
+.input-group input:focus {
+    border-color: #00e68a;
+    box-shadow: 0 0 10px rgba(0,230,138,0.3);
+}
+
+
+/* Password Eye Button */
+
+.password-box {
+    position: relative;
+}
+
+
+.password-box i {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+    cursor: pointer;
+}
+
+
+
+/* Remember & Forgot */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+
+.login-options label {
+    color: #ccc;
+}
+
+
+.login-options a {
+    color: #00e68a;
+    text-decoration: none;
+}
+
+.login-options a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Login Button */
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#00e68a,#00b86b);
+    color: #062015;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0,230,138,0.35);
+}
+
+
+
+/* Register Link */
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #c8d0dc;
+    font-size: 14px;
+}
+
+
+.register-link a {
+    color: #00e68a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* Error Message */
+
+.login-error {
+    background: rgba(255,0,0,0.15);
+    border: 1px solid rgba(255,0,0,0.4);
+    color: #ff8a8a;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+
+/* Success Message */
+
+.login-success {
+    background: rgba(0,255,120,0.15);
+    border: 1px solid rgba(0,255,120,0.4);
+    color: #6affaa;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:480px){
+
+    .login-box {
+        padding:30px 20px;
+    }
+
+    .login-logo h1 {
+        font-size:24px;
+    }
+
+    .login-box h2 {
+        font-size:21px;
+    }
+
+}
